@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jagdeep | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home">Jagdeep</a>
+      <button class="nav-toggle" aria-label="Open Menu" id="navToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#slideshow">Slideshow</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#github">GitHub</a></li>
+        <li><a href="#contact" id="openContact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home" aria-label="Intro">
+    <video class="hero-bg" autoplay muted loop playsinline preload="auto">
+    <source src="images/hero.mp4" type="video/mp4">
+    your browser does not support the video tag.
+    </video>
+    alt="Laptop on a desk with code" class="hero-bg" />
+    <div class="hero-content container">
+      <h1>JAGDEEP’S PORTFOLIO</h1>
+      <blockquote>
+        “The computer programmer is a creator of universes for which he alone is the lawgiver.”
+        <span class="cite">— Joseph Weizenbaum</span>
+      </blockquote>
+      <p class="tagline">Welcome! I’m Jagdeep, a software developer trained at Academy of Learning.</p>
+      <a class="btn" href="#contact" id="openContact2">Contact</a>
+    </div>
+  </section>
+
+  <!-- Slideshow -->
+  <section class="slideshow container" id="slideshow" aria-label="Skills Slideshow">
+    <div class="slides" id="slides">
+      <figure class="slide">
+        <img src="images/slide1.jpg" alt="Coding desk" />
+        <figcaption>Let’s build something great together.</figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="images/slide2.jpg" alt="HTML CSS JavaScript" />
+        <figcaption>Front-end: HTML • CSS • JavaScript</figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="images/slide3.jpg" alt="Python logo" />
+        <figcaption>Python for tooling & back-end scripts</figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="images/slide4.jpg" alt="SQL database icon" />
+        <figcaption>Databases & SQL</figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="images/slide5.jpg" alt="Project or portrait" />
+        <figcaption>Available to assist on your project</figcaption>
+      </figure>
+    </div>
+    <div class="dots" id="dots" aria-label="Slideshow indicators"></div>
+    <div class="arrows">
+      <button class="arrow" id="prev" aria-label="Previous slide">‹</button>
+      <button class="arrow" id="next" aria-label="Next slide">›</button>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about container" id="about">
+    <div class="about-card">
+      <img src="images/portrait.jpg" alt="Jagdeep portrait" class="portrait" />
+      <div>
+        <h2>About</h2>
+        <p>
+          I’m <strong>Jagdeep</strong> — a software developer trained at the
+          <strong>Academy of Learning</strong>. I build clean, responsive web
+          interfaces and practical features that make apps easy to use.
+        </p>
+        <p>
+          <strong>Tech I use:</strong> HTML, CSS, JavaScript, Python, SQL, and Git/GitHub.
+          I enjoy turning ideas into working prototypes and learning new tools along the way.
+        </p>
+        <p>
+          I’m open to collaborations and freelance work — reach out below!
+        </p>
+        <div class="about-links">
+          <a class="btn ghost" href="#contact" id="openContact3">Contact</a>
+          <a class="btn ghost" href="#github">View GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GitHub -->
+  <section class="github container" id="github">
+    <h2>GitHub</h2>
+    <p>You can view my coding projects on my GitHub profile here:</p>
+    <p><a id="githubLink" href="https://github.com/JagdeepSaran" target="_blank" rel="noopener">github.com/JagdeepSaran</a></p>
+  </section>
+
+  <!-- Contact (modal) -->
+  <div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle" hidden>
+    <div class="modal-content">
+      <button class="modal-close" id="closeContact" aria-label="Close">×</button>
+      <h2 id="contactTitle">Contact</h2>
+      <form id="contactForm" novalidate>
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Phone
+          <input type="tel" name="phone" placeholder="+1 (___) ___-____" />
+        </label>
+        <label>
+          Message
+          <textarea name="message" placeholder="Tell me about your project..." required></textarea>
+        </label>
+        <button class="btn" type="submit">Submit</button>
+      </form>
+      <p class="form-note">This demo form validates inputs only.</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Jagdeep • Academy of Learning</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
